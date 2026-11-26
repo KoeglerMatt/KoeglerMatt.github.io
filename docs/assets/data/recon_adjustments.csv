@@ -1,0 +1,4 @@
+Adjustment ID,Key,Target,Amount,Approval,Action,Owner,Date,Evidence
+ADJ-001,TX-015,Billing,4,Approved,Correct invoice pricing,Billing owner,2026-11-02,CR-001
+ADJ-002,TX-025,Ledger,5,Approved,Post missing service revenue,Finance owner,2026-11-02,JE-001
+ADJ-003,TX-021,Bank,10,Proposed,Request processor settlement evidence,Reconciliation owner,2026-11-04,Pending

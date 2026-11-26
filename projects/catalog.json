@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "customer-merchant-performance",
+    "title": "Customer & Merchant Performance Analytics",
+    "summary": "Find growing accounts, declining activity, and margin gaps across a fictional merchant portfolio.",
+    "problem": "Revenue growth can conceal account attrition and service costs. Compare consistent account cohorts and separate payment volume from company revenue.",
+    "competencies": [
+      5,
+      6,
+      2,
+      7
+    ],
+    "type": "Independent demonstration",
+    "kpis": [
+      "Company revenue = monthly fee + volume × service rate + transactions × fee − refunds − credits.",
+      "Contribution = revenue − processor cost − partner earned − support cost.",
+      "MoM and YoY compare the same period length. A zero prior denominator is n.a., not zero growth.",
+      "Retention = accounts active in both periods ÷ accounts active in the prior period. New accounts are excluded from the denominator."
+    ],
+    "methodology": [
+      "24 months, November 2024–October 2026; 12 fictional accounts and four partners.",
+      "SUMIFS aggregates monthly account records. Account detail compares current, prior, and prior-year revenue.",
+      "Aggregate average transaction value uses total volume ÷ total transactions; it is not an average of account averages."
+    ],
+    "limitations": [
+      "Contribution is a modeled operating measure before fixed overhead, taxes, and financing.",
+      "Small synthetic population demonstrates method and does not establish market behavior."
+    ],
+    "recommendations": [
+      "Investigate falling volume before offering discounts.",
+      "Compare service effort and margin before expanding low-contribution accounts.",
+      "Use inactivity and adoption signals to prioritize account outreach."
+    ],
+    "detail": "Account, segment, partner and month filters recalculate the live dashboard.",
+    "findings": [
+      "2 accounts are inactive in this selection. Confirm whether activity is paused, seasonal, or closed.",
+      "2 accounts have revenue down more than 10% from the prior month. Investigate the account and billing context before proposing action."
+    ]
+  },
+  {
+    "slug": "subscription-revenue-assurance",
+    "title": "Subscription Billing & Revenue Assurance",
+    "summary": "Validate pricing and invoices, distinguish underbilling from unpaid receivables, and forecast service revenue.",
+    "problem": "Contracted monthly and transaction pricing must reconcile to invoices, refunds, cash, and outstanding receivables.",
+    "competencies": [
+      0,
+      1,
+      3,
+      2,
+      7
+    ],
+    "type": "Independent demonstration",
+    "kpis": [
+      "Expected gross = monthly fee + volume × contracted rate + transactions × contracted fee.",
+      "Invoice variance = invoiced gross − expected gross. Underbilling and overbilling are reported separately.",
+      "Receivable = invoiced gross − refunds − credits − cash received.",
+      "Expected net revenue = expected gross − refunds − credits. Refunds and valid credits are not automatically revenue leakage."
+    ],
+    "methodology": [
+      "288 account-month invoices use the same fictional activity as the performance model.",
+      "Compare expected pricing to actual invoiced charges; reconcile cash separately.",
+      "Three forecast months apply an editable growth assumption to recent expected net revenue."
+    ],
+    "limitations": [
+      "Simple monthly service delivery is assumed. This is billing validation, not an ASC 606 compliance conclusion.",
+      "Underbilling is potential recoverable revenue subject to contract review. Failed payments may still be collected."
+    ],
+    "recommendations": [
+      "Correct recurring rate configuration before the next invoice run.",
+      "Route failed payments to collections and customer communication.",
+      "Validate refunds and credits before treating differences as leakage."
+    ],
+    "detail": "The live view shows pricing variance, underbilling, overbilling, and receivables by month and segment.",
+    "findings": [
+      "2 invoices are below fictional contracted pricing. Validate the configuration before correction.",
+      "1 failed-payment records require collections review. Receivables and pricing leakage are separate measures. The forecast assumes 1.5% monthly growth."
+    ]
+  },
+  {
+    "slug": "partner-reseller-performance",
+    "title": "Partner & Reseller Performance Analytics",
+    "summary": "Compare partner portfolios, calculate residual compensation, and reconcile paid amounts to earned amounts.",
+    "problem": "Partner-generated revenue, residual entitlements and payment activity need a common period and merchant mapping.",
+    "competencies": [
+      4,
+      5,
+      2,
+      3,
+      6
+    ],
+    "type": "Independent demonstration",
+    "kpis": [
+      "Residual earned = MAX(0, service revenue − processor cost) × fictional partner share.",
+      "Payout gap = earned − paid. Positive is unpaid; negative is overpaid.",
+      "Revenue report gap = internally calculated revenue − independently supplied reported revenue.",
+      "Retained margin = revenue − processor cost − partner compensation; account support cost is excluded from this measure."
+    ],
+    "methodology": [
+      "Aggregate the same account-month inputs to four partner portfolios.",
+      "Keep a mock payment-file amount independent of the entitlement formula.",
+      "Use a three-month average and editable growth rate for the live next-month forecast."
+    ],
+    "limitations": [
+      "Earned compensation includes residuals plus $12 per new activation. Fictional share agreements do not represent any employer or partner terms.",
+      "A report gap is an investigation item, not proof of missing cash or a realized loss."
+    ],
+    "recommendations": [
+      "Review each payout gap against payment dates and approvals before adjusting payments.",
+      "Request missing processor detail and trace reporting gaps to account records.",
+      "Compare partner growth with retained margin before changing commercial terms."
+    ],
+    "detail": "Filter partner and month to inspect compensation, report gaps, margin and a scenario forecast.",
+    "findings": [
+      "1 partner payouts need investigation in this period. Check timing and approval records before adjusting.",
+      "1 partner reports differ from account-level revenue. A reporting gap alone does not establish missing cash."
+    ]
+  },
+  {
+    "slug": "financial-reconciliation",
+    "title": "Financial Reconciliation & Exception Management",
+    "summary": "Trace independent payment, processor, invoice, settlement, ledger, and partner-payment sources through a complete exception lifecycle.",
+    "problem": "A matching total can hide duplicates, missing records and offsetting errors. Test key completeness and individual differences before closing the period.",
+    "competencies": [
+      1,
+      0,
+      3,
+      4,
+      8
+    ],
+    "type": "Independent demonstration",
+    "kpis": [
+      "Expected net settlement = gross activity − expected processing fee.",
+      "Each key must exist exactly once in activity and processor reporting. The key union includes source-only orphans.",
+      "Approved corrections are added to the relevant source comparison; proposed corrections remain excluded.",
+      "Closure requires source completeness and all residual monetary differences within $0.01.",
+      "Service revenue posted is compared to the monthly service schedule; transaction payment principal is not company revenue."
+    ],
+    "methodology": [
+      "60 canonical payments plus one processor-only orphan; source tables deliberately include duplicates, omissions, and amount variances.",
+      "Reconcile each source independently, then assign an owner, due date, evidence reference and next action.",
+      "Use the adjustments log to preserve original values and demonstrate investigation, approval, correction, recheck and closure."
+    ],
+    "limitations": [
+      "One settlement per payment is a teaching simplification. Real settlement batches require a separate many-to-one bridge and cutoff calendar.",
+      "Timing differences require statement evidence. Aggregate absolute differences can overlap and are not a loss estimate.",
+      "Monthly service recognition comparison illustrates completeness only, not a technical accounting opinion."
+    ],
+    "recommendations": [
+      "Recover the missing processor record and reverse the duplicate only after source verification.",
+      "Separate the unsettled payment from confirmed settlement shortages.",
+      "Recheck corrected invoices and ledger entries; retain approval and evidence references."
+    ],
+    "detail": "Switch between original and approved-adjusted comparisons. Proposed corrections never clear an exception.",
+    "findings": [
+      "10 of 61 union keys remain open under approved-adjusted comparisons. A primary exception label does not hide the other monetary checks.",
+      "The proposed $10 bank correction remains excluded. Absolute check differences can overlap and must not be treated as total financial loss."
+    ]
+  },
+  {
+    "slug": "customer-health-lifecycle",
+    "title": "Customer Health, Retention & Lifecycle Analytics",
+    "summary": "Combine activity, adoption, service effort and contribution into an explainable account-review workflow.",
+    "problem": "An account can continue generating revenue while activity declines. Review multiple signals before deciding where customer outreach can help.",
+    "competencies": [
+      5,
+      6,
+      7
+    ],
+    "type": "Independent demonstration",
+    "kpis": [
+      "Health score starts at 100, subtracts revenue-decline, inactivity, adoption-gap and ticket penalties, then is capped at 0–100.",
+      "The review band uses editable thresholds; zero-revenue accounts are inactive.",
+      "Contribution horizon value = MAX(0, latest monthly contribution) × assumed horizon months. This is a simple CLV proxy, not a lifetime prediction.",
+      "Account retention compares the latest and previous month active cohorts."
+    ],
+    "methodology": [
+      "Use latest account-month signals and compare revenue with the preceding month.",
+      "Expose every score driver and threshold in Settings.",
+      "Review account context before proposing retention, adoption or service actions."
+    ],
+    "limitations": [
+      "Independent demonstration, not a claim of production customer-success scoring work.",
+      "No causal or predictive churn model, survival analysis, discounting, or empirical lifetime estimate.",
+      "Product count is an adoption indicator, not login telemetry."
+    ],
+    "recommendations": [
+      "Validate whether inactive accounts are seasonal, paused or closed before outreach.",
+      "Prioritize declining accounts with meaningful contribution at risk.",
+      "Offer targeted adoption help only after understanding the account context."
+    ],
+    "detail": "Change the threshold and contribution horizon to see how review counts and the CLV proxy respond.",
+    "findings": [
+      "2 accounts fall below the selected score threshold of 60. Use the underlying signals to choose a next action.",
+      "The 12-month contribution estimate assumes the latest monthly contribution persists. It is a simple CLV proxy with no predicted lifetime or churn probability."
+    ]
+  }
+]

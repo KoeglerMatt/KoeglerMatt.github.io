@@ -1,0 +1,6 @@
+.openai/
+docs/qa-mobile.html
+__pycache__/
+*.pyc
+node_modules/
+projects/model-specs.json

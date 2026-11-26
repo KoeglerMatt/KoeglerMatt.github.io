@@ -1,7 +1,7 @@
 {
   "name": "Matthew Koegler",
-  "headline": "Business Operations & Systems",
-  "specialties": "Payments · Financial Operations · Revenue Reporting",
+  "headline": "Finance & Business Operations",
+  "specialties": "Billing & Revenue Operations \u00b7 Reconciliations & Performance Analytics",
   "email": "Koeglerm@yahoo.com",
   "linkedin": "https://www.linkedin.com/in/matthew-koegler/",
   "projects": [
@@ -40,7 +40,15 @@
         "Validate the record"
       ],
       "status": "Completed project",
-      "evidence": "The eight-month duration is an actual delivery timeline, not a claimed reduction against a prior schedule."
+      "evidence": "The eight-month duration is an actual delivery timeline, not a claimed reduction against a prior schedule.",
+      "competencies": [
+        0,
+        1,
+        3,
+        8
+      ],
+      "type": "Professional case study",
+      "related": []
     },
     {
       "slug": "revenue-share-operations",
@@ -78,7 +86,19 @@
         "Report & track payouts"
       ],
       "status": "Ongoing contract work",
-      "evidence": "The public samples use fictional entities and illustrative figures. They demonstrate the method and are not employer records or measured business results."
+      "evidence": "The public samples use fictional entities and illustrative figures. They demonstrate the method and are not employer records or measured business results.",
+      "competencies": [
+        1,
+        3,
+        4,
+        6,
+        8
+      ],
+      "type": "Professional case study",
+      "related": [
+        "financial-reconciliation",
+        "partner-reseller-performance"
+      ]
     },
     {
       "slug": "commission-systems",
@@ -114,14 +134,149 @@
         "Resolve exceptions"
       ],
       "status": "Implementation contribution",
-      "evidence": "No confidential compensation terms, payout amounts, or unverified efficiency metrics are included."
+      "evidence": "No confidential compensation terms, payout amounts, or unverified efficiency metrics are included.",
+      "competencies": [
+        4,
+        2,
+        8
+      ],
+      "type": "Professional case study",
+      "related": []
+    },
+    {
+      "slug": "partner-profitability-reporting",
+      "company": "PayTrace",
+      "title": "Partner activity connected to profitability.",
+      "headline": "Reporting that connected reseller account activity, revenue, and profitability over time.",
+      "category": "Reporting & operational analysis",
+      "context": "Reporting that connected reseller account activity, revenue, and profitability over time.",
+      "problem": "Different stakeholders need a consistent view of activity, financial results, and the action required.",
+      "role": "I built and supported reporting for reseller partners and internal stakeholders, adapting views to the decisions each audience needed to make.",
+      "approach": [
+        "Connected account openings, closures, account activity, revenue, and income per account.",
+        "Compared period trends and profitability across partner portfolios.",
+        "Worked with Product and business teams to clarify reporting requirements."
+      ],
+      "results": [
+        "Made partner activity and profitability available in recurring reporting.",
+        "Provided different stakeholders with consistent financial and operating measures."
+      ],
+      "solution": "Made partner activity and profitability available in recurring reporting.",
+      "tools": [
+        "Excel",
+        "Dashboard design",
+        "Partner reporting",
+        "Business requirements"
+      ],
+      "next": "Maintain consistent definitions, source traceability, and review ownership as reporting needs change.",
+      "flow": [
+        "Define the question",
+        "Validate the inputs",
+        "Analyze the difference",
+        "Explain the action"
+      ],
+      "status": "Professional experience",
+      "type": "Professional case study",
+      "competencies": [
+        2,
+        4,
+        5,
+        6,
+        7
+      ],
+      "evidence": "Professional reporting experience. Original employer workbooks and financial figures are not published. The separate partner analytics demonstration uses fictional data.",
+      "related": []
+    },
+    {
+      "slug": "budget-variance-reporting",
+      "company": "PayTrace",
+      "title": "Budget differences explained for business decisions.",
+      "headline": "Financial reporting and analysis supporting budget, actual, and forecast reviews.",
+      "category": "Reporting & operational analysis",
+      "context": "Financial reporting and analysis supporting budget, actual, and forecast reviews.",
+      "problem": "Different stakeholders need a consistent view of activity, financial results, and the action required.",
+      "role": "I supported recurring financial reporting, budgeting, forecasting, and variance analysis for department leaders and Finance. I do not claim sole authorship of the original SG&A workbook.",
+      "approach": [
+        "Compared actual results with approved budgets and reviewed period variances.",
+        "Investigated the underlying expense or revenue drivers.",
+        "Adapted reporting for Finance, Operations, Sales, and leadership."
+      ],
+      "results": [
+        "Supported recurring budget and forecast discussions with financial analysis.",
+        "Connected financial differences to the business context needed for review."
+      ],
+      "solution": "Supported recurring budget and forecast discussions with financial analysis.",
+      "tools": [
+        "Excel",
+        "Budget versus actual",
+        "Variance analysis",
+        "Forecasting"
+      ],
+      "next": "Maintain consistent definitions, source traceability, and review ownership as reporting needs change.",
+      "flow": [
+        "Define the question",
+        "Validate the inputs",
+        "Analyze the difference",
+        "Explain the action"
+      ],
+      "status": "Professional experience",
+      "type": "Professional case study",
+      "competencies": [
+        2,
+        6,
+        7
+      ],
+      "evidence": "Professional reporting and analysis. Budget underspend is not presented as savings caused by me. No actual employer figures or original source reports are included.",
+      "related": []
+    },
+    {
+      "slug": "crm-process-documentation",
+      "company": "Deposyt",
+      "title": "Clearer CRM workflows and operating guidance.",
+      "headline": "CRM workflow investigation, process documentation, and training proposals for payment operations.",
+      "category": "Reporting & operational analysis",
+      "context": "CRM workflow investigation, process documentation, and training proposals for payment operations.",
+      "problem": "Different stakeholders need a consistent view of activity, financial results, and the action required.",
+      "role": "I support merchant operations and document recurring procedures. My systems work includes examining tag behavior, handoffs, source evidence, and opportunities for clearer guidance.",
+      "approach": [
+        "Compared observed CRM behavior with existing process guidance.",
+        "Documented recurring gateway, billing, and onboarding procedures.",
+        "Organized questions, source verification, and proposed training priorities for review."
+      ],
+      "results": [
+        "Created process documentation and structured material for review and training.",
+        "Identified CRM workflow questions and documentation gaps for responsible owners."
+      ],
+      "solution": "Created process documentation and structured material for review and training.",
+      "tools": [
+        "CRM workflow analysis",
+        "SOP development",
+        "Source validation",
+        "Training documentation"
+      ],
+      "next": "Maintain consistent definitions, source traceability, and review ownership as reporting needs change.",
+      "flow": [
+        "Define the question",
+        "Validate the inputs",
+        "Analyze the difference",
+        "Explain the action"
+      ],
+      "status": "Professional experience",
+      "type": "Professional case study",
+      "competencies": [
+        0,
+        7,
+        8
+      ],
+      "evidence": "Ongoing professional work. Some procedures and training proposals remain drafts awaiting validation. No rollout, automation implementation, or measured reduction in support demand is claimed. Private CRM records and internal instructions are excluded.",
+      "related": []
     }
   ],
   "experience": [
     {
       "company": "SoundCommerce",
-      "title": "Finance & Operations Business Partner · Contract",
-      "dates": "September 2026–present",
+      "title": "Finance & Operations Business Partner \u00b7 Contract",
+      "dates": "September 2026\u2013present",
       "bullets": [
         "Redesigned revenue-share tracking to connect merchant mappings, partner calculations, reconciliation, and reporting.",
         "Own recurring reconciliations and investigate residual and partner-payment discrepancies.",
@@ -129,19 +284,29 @@
       ]
     },
     {
+      "company": "Deposyt",
+      "title": "Merchant operations & systems documentation",
+      "dates": "August 2026\u2013present",
+      "bullets": [
+        "Support onboarding, gateway, billing, payment, and account questions.",
+        "Document recurring processes and investigate CRM behavior and operational handoffs.",
+        "Prepare source-based guidance and training proposals for owner review."
+      ]
+    },
+    {
       "company": "TrueML",
       "title": "Payment Operations Specialist",
-      "dates": "February–June 2026",
+      "dates": "February\u2013June 2026",
       "bullets": [
-        "Built product profitability calculations before automated system functionality was available.",
-        "Connected payment activity, aging, commissions, and cash-flow visibility in operational reporting.",
-        "Managed, onboarded, trained, and coached one direct report."
+        "Reconciled Stripe payouts, processing fees, transaction records, and internal financial reporting.",
+        "Investigated payment exceptions and metadata-mapping issues and developed interim product-profitability reporting.",
+        "Produced operational reporting and documented recurring workflows."
       ]
     },
     {
       "company": "PartsBase",
-      "title": "Senior Financial Operations Analyst",
-      "dates": "March–June 2025",
+      "title": "Operations analysis & commission systems",
+      "dates": "June 2025\u2013summer 2025",
       "bullets": [
         "Supported CaptivateIQ implementation through compensation logic, data validation, and exception investigation.",
         "Delivered reporting and financial operations support across Sales, Operations, and Finance.",
@@ -150,14 +315,58 @@
     },
     {
       "company": "PayTrace",
-      "title": "Client Services → Finance & Accounting → Senior Financial Operations Analyst",
-      "dates": "May 2016–March 2025",
+      "title": "Client services, finance & operations",
+      "dates": "May 2016\u2013June 2025",
       "bullets": [
         "Owned the business workflow and reporting development for an eight-month billing rewrite.",
         "Managed billing across the cycle through aging, AR, and reconciliation; supported budgeting, forecasting, and revenue reporting.",
         "Built reseller reporting covering account activity and profitability; adapted reporting to different stakeholder needs.",
-        "Managed one direct report and administered biweekly payroll for 60 employees during the Financial Operations Analyst role."
+        "Managed one direct report and administered biweekly payroll for 60 employees during the Financial Operations Analyst role.",
+        "Analyzed partner account activity, new and closed accounts, revenue per account, and profitability; supported budget versus actual and forecast reviews."
       ]
     }
-  ]
+  ],
+  "summary": [
+    "I connect financial operations, business systems, and performance reporting. My experience spans more than ten years across fintech, B2B software, payment processing, and subscription and transaction revenue models.",
+    "Billing, invoicing, reconciliations, residuals, commissions, and partner payments are central to my work. I use financial, customer, merchant, and partner activity to investigate discrepancies, understand profitability, and explain performance.",
+    "I work across Finance, Sales, Product, Operations, and customer-facing teams to define requirements, improve data integrity, build useful dashboards, and make recurring processes easier to run."
+  ],
+  "categories": [
+    "Billing & Invoicing",
+    "Financial Reconciliations",
+    "Financial Analysis & Reporting",
+    "Revenue Operations & Assurance",
+    "Residuals, Commissions & Partner Operations",
+    "Customer, Merchant & Partner Performance Analytics",
+    "Business Intelligence & Dashboards",
+    "Commercial & Business Operations",
+    "Business Systems & Process Improvement"
+  ],
+  "capabilities": [
+    {
+      "title": "Billing & revenue",
+      "text": "Subscription and transaction billing, invoicing, pricing and fee analysis, accounts receivable, revenue assurance, and discrepancy investigation."
+    },
+    {
+      "title": "Reconciliations & controls",
+      "text": "Payment, processor, bank, billing, merchant, partner, and payout reconciliation. Exception management, root cause analysis, and financial controls."
+    },
+    {
+      "title": "Financial & performance analysis",
+      "text": "Profitability, variance analysis, budget versus actual, forecasting, customer and account activity, partner trends, KPIs, and management reporting."
+    },
+    {
+      "title": "Partners & commercial operations",
+      "text": "Residuals, commission validation, revenue sharing, reseller reporting, referral compensation, partner payments, and collaboration with Sales and customer teams."
+    },
+    {
+      "title": "Business intelligence",
+      "text": "Dashboard design, data visualization, executive reporting, reporting requirements, and consistent definitions that connect source activity to business decisions."
+    },
+    {
+      "title": "Systems & process improvement",
+      "text": "Business analysis, requirements gathering, workflow mapping, CRM and billing systems, implementation support, testing, reporting automation, SOPs, and training."
+    }
+  ],
+  "industries": "Fintech \u00b7 B2B SaaS \u00b7 Payment gateways \u00b7 Merchant services \u00b7 Proprietary software \u00b7 Subscription and transaction revenue \u00b7 Direct and reseller distribution"
 }

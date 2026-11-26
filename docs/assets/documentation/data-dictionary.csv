@@ -1,0 +1,66 @@
+Dataset,Field,Unit / type,Definition
+monthly_activity,Month,calendar month (YYYY-MM),"Calendar month key, YYYY-MM; one record per account-month in activity and invoices."
+monthly_activity,Account,identifier/category or count,Fictional account identifier. Join to monthly activity using Account and Month.
+monthly_activity,Segment,identifier/category or count,Fictional business segment used to filter like-for-like account comparisons.
+monthly_activity,Partner,identifier/category or count,Fictional referral/reseller portfolio identifier.
+monthly_activity,Volume,USD,Processed customer payment principal in USD. Not company revenue.
+monthly_activity,Transactions,count,Count of processed transactions in the account-month.
+monthly_activity,Monthly fee,USD,Contracted recurring service fee in USD; zero before activation and after inactivity.
+monthly_activity,Volume rate,decimal rate,"Contracted service fee per dollar processed, stored as a decimal rate."
+monthly_activity,Per transaction,identifier/category or count,Contracted service fee per processed transaction in USD.
+monthly_activity,Processor cost,USD,Modeled variable processor expense in USD.
+monthly_activity,Support cost,USD,Modeled account servicing expense in USD; excludes fixed overhead.
+monthly_activity,Partner share,decimal rate,Fictional decimal share of positive service revenue less processor cost.
+monthly_activity,Refunds,USD,"Valid service-fee refunds in USD, reducing revenue and invoices."
+monthly_activity,Credits,USD,"Valid service-fee credits in USD, reducing revenue and invoices."
+monthly_activity,Products used,count,"Synthetic adopted product count from zero to four, not login telemetry."
+monthly_activity,Days inactive,count,Synthetic days since account engagement at the month end. Distinct from transaction activity.
+monthly_activity,Tickets,count,Synthetic support ticket count in the account-month.
+monthly_activity,New activation,count,One for the first active account-month; otherwise zero.
+monthly_activity,Activation commission rate,identifier/category or count,Fictional USD bounty per new account activation.
+subscription_invoices,Month,calendar month (YYYY-MM),"Calendar month key, YYYY-MM; one record per account-month in activity and invoices."
+subscription_invoices,Account,identifier/category or count,Fictional account identifier. Join to monthly activity using Account and Month.
+subscription_invoices,Segment,identifier/category or count,Fictional business segment used to filter like-for-like account comparisons.
+subscription_invoices,Monthly fee,USD,Contracted recurring service fee in USD; zero before activation and after inactivity.
+subscription_invoices,Volume,USD,Processed customer payment principal in USD. Not company revenue.
+subscription_invoices,Transactions,count,Count of processed transactions in the account-month.
+subscription_invoices,Volume rate,decimal rate,"Contracted service fee per dollar processed, stored as a decimal rate."
+subscription_invoices,Per transaction,identifier/category or count,Contracted service fee per processed transaction in USD.
+subscription_invoices,Invoice gross,USD,Actual mock invoice charge before refunds and credits in USD.
+subscription_invoices,Refunds,USD,"Valid service-fee refunds in USD, reducing revenue and invoices."
+subscription_invoices,Credits,USD,"Valid service-fee credits in USD, reducing revenue and invoices."
+subscription_invoices,Payment state,identifier/category or count,Paid or Failed on the mock invoice collection attempt.
+subscription_invoices,Cash received,identifier/category or count,Mock invoice cash collection in USD; zero on a failed collection.
+subscription_invoices,Processor cost,USD,Modeled variable processor expense in USD.
+subscription_invoices,Partner earned,USD,Mock total residual plus activation commission expense in USD.
+subscription_invoices,Support cost,USD,Modeled account servicing expense in USD; excludes fixed overhead.
+recon_activity,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_activity,Account,identifier/category or count,Fictional account identifier. Join to monthly activity using Account and Month.
+recon_activity,Gross payment,USD,Canonical customer payment principal in USD.
+recon_activity,Expected fee,USD,Expected processor fee withheld from settlement in USD.
+recon_activity,Expected service revenue,USD,Monthly service amount in USD; separate from customer payment principal.
+recon_activity,Partner earned,USD,Mock total residual plus activation commission expense in USD.
+recon_processor,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_processor,Gross reported,USD,Gross payment principal independently reported by the mock processor in USD.
+recon_processor,Fee reported,USD,Processing fee reported by the mock processor in USD.
+recon_invoices,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_invoices,Service billed,USD,Independent mock invoice service charge in USD.
+recon_bank,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_bank,Net settled,USD,"Independent mock bank cash deposit in USD, after withheld processing fees."
+recon_ledger,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_ledger,Service revenue posted,USD,Independent internal ledger service revenue in USD for the period.
+recon_partner_payments,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_partner_payments,Paid,USD,Independent partner payment-file amount in USD.
+recon_adjustments,Adjustment ID,identifier/category or count,Unique mock correction record identifier.
+recon_adjustments,Key,identifier/category or count,Synthetic transaction or allocation key. Union across all source files detects source-only orphans.
+recon_adjustments,Target,identifier/category or count,"Billing, Ledger or Bank comparison affected by the correction."
+recon_adjustments,Amount,USD,Signed USD correction added only to its target when approved.
+recon_adjustments,Approval,identifier/category or count,Approved or Proposed. Proposed entries never affect closure.
+recon_adjustments,Action,identifier/category or count,Investigation or correction step recorded in the mock workflow.
+recon_adjustments,Owner,identifier/category or count,Fictional responsible role for follow-up and approval.
+recon_adjustments,Date,identifier/category or count,Recorded correction/review date in ISO YYYY-MM-DD.
+recon_adjustments,Evidence,identifier/category or count,Mock approval or source-document reference. Pending means no approved evidence.
+partner_payments,Month,calendar month (YYYY-MM),"Calendar month key, YYYY-MM; one record per account-month in activity and invoices."
+partner_payments,Partner,identifier,Fictional referral/reseller portfolio identifier.
+partner_payments,Paid,USD,Independent partner payment-file amount in USD.
+partner_payments,Reported revenue,USD,Independent fictional partner revenue report. Compare to account-level service revenue for the same month and partner.
